@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T17:51:31.532Z",
+  "generatedAt": "2026-12-05T00:49:47.207Z",
   "houseName": "Home",
   "timezone": "Australia/Sydney",
   "suburb": "SPENCE",
   "sections": {
     "bins": {
       "ok": true,
-      "fetchedAt": "2026-12-04T17:51:31.532Z",
+      "fetchedAt": "2026-12-05T00:49:47.207Z",
       "data": {
         "suburb": "SPENCE",
         "splitSuburb": null,
@@ -56,132 +56,132 @@
     },
     "weather": {
       "ok": true,
-      "fetchedAt": "2026-12-04T17:51:30.781Z",
+      "fetchedAt": "2026-12-05T00:49:44.570Z",
       "data": {
         "now": {
-          "temp": 15.3,
-          "feelsLike": 15.8,
-          "humidity": 88,
+          "temp": 26.5,
+          "feelsLike": 26.3,
+          "humidity": 33,
           "code": 0,
-          "wind": 3.2,
-          "windDir": 313,
-          "isDay": false,
+          "wind": 16.8,
+          "windDir": 298,
+          "isDay": true,
           "precipitation": 0,
-          "observedAt": "2026-12-05T04:45"
+          "observedAt": "2026-12-05T11:45"
         },
         "today": {
           "date": "2026-12-05",
           "weekday": "Saturday",
           "code": 0,
-          "max": 29.3,
-          "min": 14.7,
+          "max": 28.8,
+          "min": 14.8,
           "rain": 0,
           "rainChance": 0,
           "uv": 9.35,
           "sunrise": "2026-12-05T05:41",
           "sunset": "2026-12-05T20:06",
-          "windMax": 19
+          "windMax": 17.7
         },
         "days": [
           {
             "date": "2026-12-05",
             "weekday": "Saturday",
             "code": 0,
-            "max": 29.3,
-            "min": 14.7,
+            "max": 28.8,
+            "min": 14.8,
             "rain": 0,
             "rainChance": 0,
             "uv": 9.35,
             "sunrise": "2026-12-05T05:41",
             "sunset": "2026-12-05T20:06",
-            "windMax": 19
+            "windMax": 17.7
           },
           {
             "date": "2026-12-06",
             "weekday": "Sunday",
             "code": 45,
-            "max": 31.3,
-            "min": 14.5,
+            "max": 31,
+            "min": 14.9,
             "rain": 0,
             "rainChance": 0,
             "uv": 9.45,
             "sunrise": "2026-12-06T05:41",
             "sunset": "2026-12-06T20:07",
-            "windMax": 18.1
+            "windMax": 17.7
           },
           {
             "date": "2026-12-07",
             "weekday": "Monday",
-            "code": 53,
-            "max": 23.6,
-            "min": 11.3,
-            "rain": 0.9,
-            "rainChance": 57,
-            "uv": 9.35,
+            "code": 55,
+            "max": 25.1,
+            "min": 10.5,
+            "rain": 1.4,
+            "rainChance": 56,
+            "uv": 9,
             "sunrise": "2026-12-07T05:41",
             "sunset": "2026-12-07T20:08",
-            "windMax": 23.7
+            "windMax": 21.6
           }
         ],
         "hourly": [
           {
-            "time": "2026-12-05T04:00",
-            "temp": 15.8,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-05T05:00",
-            "temp": 15.1,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-05T06:00",
-            "temp": 14.7,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-05T07:00",
-            "temp": 16.7,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-05T08:00",
-            "temp": 19.9,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-05T09:00",
-            "temp": 22.9,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-05T10:00",
-            "temp": 25,
-            "rainChance": 0
-          },
-          {
             "time": "2026-12-05T11:00",
-            "temp": 26.4,
+            "temp": 25.7,
             "rainChance": 0
           },
           {
             "time": "2026-12-05T12:00",
-            "temp": 27.7,
+            "temp": 26.8,
             "rainChance": 0
           },
           {
             "time": "2026-12-05T13:00",
-            "temp": 28.7,
+            "temp": 27.7,
             "rainChance": 0
           },
           {
             "time": "2026-12-05T14:00",
-            "temp": 29.2,
+            "temp": 28.4,
             "rainChance": 0
           },
           {
             "time": "2026-12-05T15:00",
-            "temp": 29.3,
+            "temp": 28.7,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T16:00",
+            "temp": 28.8,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T17:00",
+            "temp": 28.7,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T18:00",
+            "temp": 28,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T19:00",
+            "temp": 26.4,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T20:00",
+            "temp": 23.5,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T21:00",
+            "temp": 21.4,
+            "rainChance": 0
+          },
+          {
+            "time": "2026-12-05T22:00",
+            "temp": 19.6,
             "rainChance": 0
           }
         ]
@@ -189,23 +189,23 @@
     },
     "air": {
       "ok": true,
-      "fetchedAt": "2026-12-04T17:51:31.437Z",
+      "fetchedAt": "2026-12-05T00:49:45.033Z",
       "data": {
-        "aqi": 15,
+        "aqi": 18,
         "band": {
           "label": "Good",
           "tone": "good"
         },
-        "pm25": 4.4,
-        "pm10": 5.6,
-        "uv": 0,
-        "observedAt": "2026-12-05T04:00",
+        "pm25": 2.9,
+        "pm10": 3.8,
+        "uv": 9.95,
+        "observedAt": "2026-12-05T11:00",
         "scale": "US AQI"
       }
     },
     "holidays": {
       "ok": true,
-      "fetchedAt": "2026-12-04T17:51:31.070Z",
+      "fetchedAt": "2026-12-05T00:49:44.680Z",
       "data": {
         "asOf": "2026-12-05",
         "isTodayHoliday": null,
@@ -250,7 +250,7 @@
     },
     "fire": {
       "ok": true,
-      "fetchedAt": "2026-12-04T17:51:31.413Z",
+      "fetchedAt": "2026-12-05T00:49:44.729Z",
       "data": null
     }
   }
