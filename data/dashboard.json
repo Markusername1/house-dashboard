@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T22:13:36.226Z",
+  "generatedAt": "2026-12-21T01:30:17.732Z",
   "houseName": "Home",
   "timezone": "Australia/Sydney",
   "suburb": "SPENCE",
   "sections": {
     "bins": {
       "ok": true,
-      "fetchedAt": "2026-12-20T22:13:36.151Z",
+      "fetchedAt": "2026-12-21T01:30:17.727Z",
       "data": {
         "suburb": "SPENCE",
         "splitSuburb": null,
@@ -56,18 +56,18 @@
     },
     "weather": {
       "ok": true,
-      "fetchedAt": "2026-12-20T22:13:35.756Z",
+      "fetchedAt": "2026-12-21T01:30:17.211Z",
       "data": {
         "now": {
-          "temp": 21.2,
-          "feelsLike": 22.4,
-          "humidity": 61,
+          "temp": 29.2,
+          "feelsLike": 30.7,
+          "humidity": 30,
           "code": 0,
-          "wind": 0.3,
-          "windDir": 45,
+          "wind": 7.2,
+          "windDir": 338,
           "isDay": true,
           "precipitation": 0,
-          "observedAt": "2026-12-21T09:00"
+          "observedAt": "2026-12-21T12:30"
         },
         "today": {
           "date": "2026-12-21",
@@ -116,8 +116,8 @@
             "max": 26.7,
             "min": 13.5,
             "rain": 17.2,
-            "rainChance": 94,
-            "uv": 7.15,
+            "rainChance": 100,
+            "uv": 7.55,
             "sunrise": "2026-12-23T05:46",
             "sunset": "2026-12-23T20:18",
             "windMax": 26.1
@@ -125,44 +125,29 @@
         ],
         "hourly": [
           {
-            "time": "2026-12-21T09:00",
-            "temp": 21.2,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-21T10:00",
-            "temp": 24.2,
-            "rainChance": 0
-          },
-          {
-            "time": "2026-12-21T11:00",
-            "temp": 26.7,
-            "rainChance": 0
-          },
-          {
             "time": "2026-12-21T12:00",
             "temp": 28.5,
-            "rainChance": 0
+            "rainChance": 1
           },
           {
             "time": "2026-12-21T13:00",
             "temp": 29.7,
-            "rainChance": 0
+            "rainChance": 2
           },
           {
             "time": "2026-12-21T14:00",
             "temp": 30.2,
-            "rainChance": 0
+            "rainChance": 2
           },
           {
             "time": "2026-12-21T15:00",
             "temp": 30.5,
-            "rainChance": 0
+            "rainChance": 1
           },
           {
             "time": "2026-12-21T16:00",
             "temp": 30.5,
-            "rainChance": 0
+            "rainChance": 1
           },
           {
             "time": "2026-12-21T17:00",
@@ -177,35 +162,50 @@
           {
             "time": "2026-12-21T19:00",
             "temp": 29.3,
-            "rainChance": 2
+            "rainChance": 1
           },
           {
             "time": "2026-12-21T20:00",
             "temp": 27.9,
             "rainChance": 2
+          },
+          {
+            "time": "2026-12-21T21:00",
+            "temp": 26,
+            "rainChance": 2
+          },
+          {
+            "time": "2026-12-21T22:00",
+            "temp": 24.4,
+            "rainChance": 1
+          },
+          {
+            "time": "2026-12-21T23:00",
+            "temp": 22.5,
+            "rainChance": 0
           }
         ]
       }
     },
     "air": {
       "ok": true,
-      "fetchedAt": "2026-12-20T22:13:36.056Z",
+      "fetchedAt": "2026-12-21T01:30:17.732Z",
       "data": {
-        "aqi": 32,
+        "aqi": 35,
         "band": {
           "label": "Good",
           "tone": "good"
         },
-        "pm25": 9.7,
-        "pm10": 12.6,
-        "uv": 4.45,
-        "observedAt": "2026-12-21T09:00",
+        "pm25": 8.1,
+        "pm10": 10.7,
+        "uv": 11.8,
+        "observedAt": "2026-12-21T12:00",
         "scale": "US AQI"
       }
     },
     "holidays": {
       "ok": true,
-      "fetchedAt": "2026-12-20T22:13:35.859Z",
+      "fetchedAt": "2026-12-21T01:30:17.294Z",
       "data": {
         "asOf": "2026-12-21",
         "isTodayHoliday": null,
@@ -250,7 +250,7 @@
     },
     "fire": {
       "ok": true,
-      "fetchedAt": "2026-12-20T22:13:36.226Z",
+      "fetchedAt": "2026-12-21T01:30:17.385Z",
       "data": null
     }
   }
