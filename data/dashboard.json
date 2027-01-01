@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T01:34:48.791Z",
+  "generatedAt": "2027-01-01T09:36:23.870Z",
   "houseName": "Home",
   "timezone": "Australia/Sydney",
   "suburb": "SPENCE",
   "sections": {
     "bins": {
       "ok": true,
-      "fetchedAt": "2027-01-01T01:34:48.513Z",
+      "fetchedAt": "2027-01-01T09:36:23.091Z",
       "data": {
         "suburb": "SPENCE",
         "splitSuburb": null,
@@ -56,65 +56,65 @@
     },
     "weather": {
       "ok": true,
-      "fetchedAt": "2027-01-01T01:34:48.512Z",
+      "fetchedAt": "2027-01-01T09:36:22.799Z",
       "data": {
         "now": {
-          "temp": 19.3,
-          "feelsLike": 19.9,
-          "humidity": 36,
-          "code": 0,
-          "wind": 6.3,
-          "windDir": 175,
-          "isDay": true,
+          "temp": 18.5,
+          "feelsLike": 17.1,
+          "humidity": 58,
+          "code": 2,
+          "wind": 10,
+          "windDir": 97,
+          "isDay": false,
           "precipitation": 0,
-          "observedAt": "2027-01-01T12:30"
+          "observedAt": "2027-01-01T20:30"
         },
         "today": {
           "date": "2027-01-01",
           "weekday": "Friday",
           "code": 3,
-          "max": 23,
+          "max": 22.8,
           "min": 10,
           "rain": 0,
           "rainChance": 29,
           "uv": 9.5,
           "sunrise": "2027-01-01T05:52",
           "sunset": "2027-01-01T20:21",
-          "windMax": 17.2
+          "windMax": 16.4
         },
         "days": [
           {
             "date": "2027-01-01",
             "weekday": "Friday",
             "code": 3,
-            "max": 23,
+            "max": 22.8,
             "min": 10,
             "rain": 0,
             "rainChance": 29,
             "uv": 9.5,
             "sunrise": "2027-01-01T05:52",
             "sunset": "2027-01-01T20:21",
-            "windMax": 17.2
+            "windMax": 16.4
           },
           {
             "date": "2027-01-02",
             "weekday": "Saturday",
             "code": 3,
-            "max": 25.7,
-            "min": 12.5,
+            "max": 25.6,
+            "min": 12.1,
             "rain": 0,
             "rainChance": 0,
             "uv": 9.55,
             "sunrise": "2027-01-02T05:52",
             "sunset": "2027-01-02T20:21",
-            "windMax": 14.5
+            "windMax": 13.4
           },
           {
             "date": "2027-01-03",
             "weekday": "Sunday",
-            "code": 1,
-            "max": 28.4,
-            "min": 11.2,
+            "code": 0,
+            "max": 28.3,
+            "min": 11.4,
             "rain": 0,
             "rainChance": 0,
             "uv": 9.55,
@@ -125,63 +125,63 @@
         ],
         "hourly": [
           {
-            "time": "2027-01-01T12:00",
-            "temp": 18.5,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T13:00",
+            "time": "2027-01-01T20:00",
             "temp": 20,
             "rainChance": 0
           },
           {
-            "time": "2027-01-01T14:00",
-            "temp": 21.5,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T15:00",
-            "temp": 22.8,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T16:00",
-            "temp": 22.9,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T17:00",
-            "temp": 22.7,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T18:00",
-            "temp": 22.3,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T19:00",
-            "temp": 21.4,
-            "rainChance": 0
-          },
-          {
-            "time": "2027-01-01T20:00",
-            "temp": 20.8,
-            "rainChance": 0
-          },
-          {
             "time": "2027-01-01T21:00",
-            "temp": 17.2,
+            "temp": 16.8,
             "rainChance": 0
           },
           {
             "time": "2027-01-01T22:00",
-            "temp": 15.3,
+            "temp": 15.2,
             "rainChance": 0
           },
           {
             "time": "2027-01-01T23:00",
             "temp": 14.2,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T00:00",
+            "temp": 13.4,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T01:00",
+            "temp": 12.8,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T02:00",
+            "temp": 12.7,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T03:00",
+            "temp": 12.9,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T04:00",
+            "temp": 12.6,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T05:00",
+            "temp": 12.1,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T06:00",
+            "temp": 12.2,
+            "rainChance": 0
+          },
+          {
+            "time": "2027-01-02T07:00",
+            "temp": 13.2,
             "rainChance": 0
           }
         ]
@@ -189,23 +189,23 @@
     },
     "air": {
       "ok": true,
-      "fetchedAt": "2027-01-01T01:34:48.702Z",
+      "fetchedAt": "2027-01-01T09:36:23.093Z",
       "data": {
-        "aqi": 25,
+        "aqi": 33,
         "band": {
           "label": "Good",
           "tone": "good"
         },
-        "pm25": 3.5,
-        "pm10": 4.6,
-        "uv": 11.5,
-        "observedAt": "2027-01-01T12:00",
+        "pm25": 4.6,
+        "pm10": 6.3,
+        "uv": 0,
+        "observedAt": "2027-01-01T20:00",
         "scale": "US AQI"
       }
     },
     "holidays": {
       "ok": true,
-      "fetchedAt": "2027-01-01T01:34:48.505Z",
+      "fetchedAt": "2027-01-01T09:36:23.483Z",
       "data": {
         "asOf": "2027-01-01",
         "isTodayHoliday": {
@@ -256,7 +256,7 @@
     },
     "fire": {
       "ok": true,
-      "fetchedAt": "2027-01-01T01:34:48.791Z",
+      "fetchedAt": "2027-01-01T09:36:23.870Z",
       "data": null
     }
   }
